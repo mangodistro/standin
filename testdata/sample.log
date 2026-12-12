@@ -1,0 +1,10 @@
+203.0.113.42 - - [12/Mar/2026:09:14:07 +0000] "GET /api/orders?id=1187 HTTP/1.1" 200 5123 "-" "Mozilla/5.0"
+203.0.113.58 - - [12/Mar/2026:09:14:09 +0000] "POST /login HTTP/1.1" 401 112 "-" "curl/8.5.0"
+2001:db8:4f2a:10::8c1 - - [12/Mar/2026:09:14:11 +0000] "GET / HTTP/1.1" 200 1840 "-" "Mozilla/5.0"
+Mar 12 09:15:02 gw sshd[2231]: Failed password for invalid user admin from 198.51.100.77 port 50412
+Mar 12 09:15:40 gw dhcpd[812]: DHCPACK on 10.20.30.41 to 00:00:5e:00:53:2a (laptop-7) via eth1
+Mar 12 09:16:03 gw kernel: DROP IN=eth0 OUT= MAC=00:00:5e:00:53:01:00:00:5e:00:53:99:08:00 SRC=198.51.100.77 DST=192.0.2.10 PROTO=TCP SPT=50413 DPT=23
+Mar 12 09:16:20 gw resolver[640]: client 10.20.30.41#53201: query 42.113.0.203.in-addr.arpa IN PTR
+Mar 12 09:17:45 gw app[1022]: upstream 10.20.31.5:9000 timed out after 30s (pool 10.20.31.0/24)
+Mar 12 09:17:46 gw app[1022]: retrying via [fd12:3456:789a::5]:9000, then ::ffff:10.20.31.6
+Mar 12 09:18:00 gw app[1022]: health 127.0.0.1 ok, mDNS 224.0.0.251 ignored, netmask 255.255.255.0

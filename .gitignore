@@ -1,0 +1,13 @@
+# Build output
+/standin
+*.exe
+*.test
+
+# Coverage and profiles
+*.out
+!testdata/*.out
+*.prof
+
+# Keys made while trying the tool; the ones in testdata are public on purpose
+*.key
+!testdata/*.key
